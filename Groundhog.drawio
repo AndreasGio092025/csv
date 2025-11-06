@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" version="28.2.9">
+  <diagram name="Page-1" id="ICJDtZUxwi-dZyCDl2Bp">
+    <mxGraphModel dx="1106" dy="686" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-2" target="_WYHchjIUDM0KjZn8hIa-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-2" value="&lt;font size=&quot;3&quot;&gt;start&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="32.5" y="10" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-4" target="_WYHchjIUDM0KjZn8hIa-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-4" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Lese Groundhound.csv&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="27.5" y="130" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-6" target="_WYHchjIUDM0KjZn8hIa-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-6" target="_WYHchjIUDM0KjZn8hIa-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-6" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;splitt hver linje&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="35" y="390" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-9" value="feil parsing&amp;nbsp;&lt;div&gt;hopp over linje&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="170" y="390" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-10" target="_WYHchjIUDM0KjZn8hIa-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-10" value="lager modell&lt;div&gt;legger til objekter&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="35" y="505" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-13" target="_WYHchjIUDM0KjZn8hIa-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-13" value="bruker modellen til utskrift og filter" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="32.5" y="640" width="85" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-15" value="avslutter" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="35" y="770" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_WYHchjIUDM0KjZn8hIa-21" target="_WYHchjIUDM0KjZn8hIa-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_WYHchjIUDM0KjZn8hIa-21" value="Skipper header(overskrift" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="27.5" y="260" width="100" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

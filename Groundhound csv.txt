@@ -1,0 +1,102 @@
+Dette programmet gjør om Csv data til lesbar data for csharp, da kan man hente ut og filtrere den dataen man trenger som visst under
+i dette programmet så har jeg laget en modell med objekter som jeg leser ut og legger filter på som kan filtrere ut verdier
+som når det var "full shadow" med tempratur under 23(fahrenheit), alle årene i dokumente med komma som skille og alle år Phil's "spådom" (shadow/no shadow)+ gjennomsnitt tempratur nordøst i Mars
+
+
+
+
+
+
+
+							Groundhound csv : 
+
+namespace csv;
+
+class Program
+
+    static void Main(string[] args)
+    
+       						 var CsvData = File.ReadAllLines("./Groundhound.csv");
+	
+						**--- leser csv filen Grouhndhound.csv**
+	
+
+        				var groundHogs = CsvData.Skip(1).Select(CsvData => new GroundhogData(CsvData));
+	
+					**--- skipper header(første linje**
+			
+			
+				public class GroundhogData
+			
+	 
+    				public int Year;
+    
+   				 public string PunxsutawneyPhil;
+
+    				public double FebruaryAvg;
+
+    				public double FebruaryAvgNorteast;
+
+    				public double FebAvgMidwest;
+
+   				public double FebruaryAvgpenn;
+
+    				public double MarchAvg;
+
+    				public double MarchAvgNorteast;
+
+    				public double MarchAvgPenn;
+				
+				
+				**--- lager modeller for objektene( År + "Phil's vurderingerer/oppførsel" + tempratur)**
+
+            			
+				public GroundhogData(string CsvData)
+            
+                   		 var values = CsvData.Split(',');
+                		 _ = int.TryParse(values[0], out Year);
+                    		PunxsutawneyPhil = values[1];
+                		_ = double.TryParse(values[2],CultureInfo.InvariantCulture, out FebruaryAvg);
+                		_ = double.TryParse(values[3],CultureInfo.InvariantCulture, out FebruaryAvgNorteast);
+               			 _ = double.TryParse(values[4],CultureInfo.InvariantCulture, out FebAvgMidwest);
+               			 _ = double.TryParse(values[5],CultureInfo.InvariantCulture, out FebruaryAvgpenn);
+                		_ = double.TryParse(values[6],CultureInfo.InvariantCulture, out MarchAvg);
+                		_= double.TryParse(values[7], CultureInfo.InvariantCulture,out MarchAvgNorteast);
+                		_= double.TryParse(values[8],CultureInfo.InvariantCulture, out MarchAvgPenn);
+                
+			**--- splitter opp datene med (',') konverter informasjonen til leselig data for csharp slik at den
+
+			kan ta ut data og filtrere den informasjonen som trengs(int,string og double)
+
+			jeg trengte Cultureinfo.InvariantCulture på double verdiene for å lese tallene med desimaler**
+		
+
+
+       
+	foreach (var groundHog in groundHogs) Console.WriteLine($"Year: {groundHog.Year}  Phil has {groundHog.PunxsutawneyPhil} the temperatur in northeast was {groundHog.MarchAvgNorteast} °F in 	March");
+
+      ** --- her printer  vi ut årene Phil(murmeldyret) og hans "spådom"(full shadow/no shadow osv)  fra år 1886 - 2016 og tempratur i Nordøst disse årene**
+
+
+	
+	 var Years = groundHogs.Select(r => r.Year).ToList();
+        Console.WriteLine("=== Alle år ===");
+        Console.WriteLine(string.Join(",", Years));
+        var ColdShadowYears = groundHogs
+        
+	**---- her finner vi alle årene i csv filen og skriver ut med komma mellom 1886 -2016**
+	
+	
+	.Where(r => r.PunxsutawneyPhil == "Full Shadow" &&
+                    r.FebruaryAvgpenn < 23)
+        .ToList();
+
+        Console.WriteLine("\n === Years With Full Shadow and Avg tempratur under 23 °F february in pennsylvania ( < 23°F) == ");
+        foreach (var r in ColdShadowYears)
+	
+	**--- lager en liste for Pennsylvania og filtrerer ut hvilket år Phil har "full shadow" og temperatur under < 23 fahrenheit i gjennomsnitt i februar**
+
+
+						Console.WriteLine($"{r.Year}: {r.FebruaryAvgpenn}°F");
+        					
+						**--- skriver ut verdiene**
